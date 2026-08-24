@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Alejandro Mora",
+    "email": "alejandro.mora@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234567"
+  },
+  {
+    "name": "Ana Perez",
+    "email": "ana.perez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234568"
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "email": "carlos.rodriguez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234569"
+  },
+  {
+    "name": "Daniela Gomez",
+    "email": "daniela.gomez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234570"
+  },
+  {
+    "name": "Esteban Ruiz",
+    "email": "esteban.ruiz@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234571"
+  },
+  {
+    "name": "Fernanda Lopez",
+    "email": "fernanda.lopez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234572"
+  },
+  {
+    "name": "Gabriel Torres",
+    "email": "gabriel.torres@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234573"
+  },
+  {
+    "name": "Helena Castro",
+    "email": "helena.castro@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234574"
+  },
+  {
+    "name": "Isabel Martinez",
+    "email": "isabel.martinez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234575"
+  },
+  {
+    "name": "Jorge Ramirez",
+    "email": "jorge.ramirez@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234576"
+  },
+  {
+    "name": "Karen Silva",
+    "email": "karen.silva@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234577"
+  },
+  {
+    "name": "Luis Herrera",
+    "email": "luis.herrera@example.com",
+    "password": "DemoPass2026!",
+    "phone_number": "+573001234578"
+  }
+]
